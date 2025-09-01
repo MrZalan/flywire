@@ -1,0 +1,8 @@
+Region: MB_PED_L
+Number of nodes: 131
+Number of edges: 161
+Density: 0.00945
+Transitivity: 0.01681
+Average clustering coefficient: 0.02738
+Degree assortativity coefficient: -0.16055
+Average shortest path length (largest component): 2.00000

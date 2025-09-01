@@ -1,0 +1,8 @@
+Region: SMP_L
+Number of nodes: 12264
+Number of edges: 19840
+Density: 0.00013
+Transitivity: 0.00496
+Average clustering coefficient: 0.04032
+Degree assortativity coefficient: -0.05196
+Average shortest path length (largest component): 5.61290

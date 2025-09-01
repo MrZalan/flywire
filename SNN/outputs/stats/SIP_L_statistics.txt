@@ -1,0 +1,8 @@
+Region: SIP_L
+Number of nodes: 385
+Number of edges: 523
+Density: 0.00354
+Transitivity: 0.00521
+Average clustering coefficient: 0.04071
+Degree assortativity coefficient: -0.09422
+Average shortest path length (largest component): 2.15000

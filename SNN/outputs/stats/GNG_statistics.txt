@@ -1,0 +1,8 @@
+Region: GNG
+Number of nodes: 5626
+Number of edges: 10286
+Density: 0.00033
+Transitivity: 0.01038
+Average clustering coefficient: 0.05346
+Degree assortativity coefficient: -0.05354
+Average shortest path length (largest component): 3.78740

@@ -1,0 +1,8 @@
+Region: MB_VL_L
+Number of nodes: 2492
+Number of edges: 4161
+Density: 0.00067
+Transitivity: 0.02073
+Average clustering coefficient: 0.05358
+Degree assortativity coefficient: -0.16581
+Average shortest path length (largest component): 2.88116

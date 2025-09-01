@@ -1,0 +1,7 @@
+Number of nodes: 7014
+Number of edges: 14028
+Density: 0.00029
+Transitivity: 0.00031
+Average clustering coefficient: 0.00035
+Degree assortativity coefficient: -0.16320
+Average shortest path length (largest component): 0.00000

@@ -1,0 +1,8 @@
+Region: AL_L
+Number of nodes: 7014
+Number of edges: 14283
+Density: 0.00029
+Transitivity: 0.03772
+Average clustering coefficient: 0.06620
+Degree assortativity coefficient: -0.02845
+Average shortest path length (largest component): 3.39668

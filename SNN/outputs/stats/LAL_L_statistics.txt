@@ -1,0 +1,8 @@
+Region: LAL_L
+Number of nodes: 2945
+Number of edges: 4744
+Density: 0.00055
+Transitivity: 0.00612
+Average clustering coefficient: 0.03541
+Degree assortativity coefficient: -0.04643
+Average shortest path length (largest component): 5.82363

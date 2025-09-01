@@ -1,0 +1,8 @@
+Region: AVLP_L
+Number of nodes: 6434
+Number of edges: 11846
+Density: 0.00029
+Transitivity: 0.00727
+Average clustering coefficient: 0.05437
+Degree assortativity coefficient: -0.06854
+Average shortest path length (largest component): 3.63426

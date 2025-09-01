@@ -1,0 +1,8 @@
+Region: EB
+Number of nodes: 1352
+Number of edges: 5154
+Density: 0.00282
+Transitivity: 0.13294
+Average clustering coefficient: 0.14451
+Degree assortativity coefficient: 0.04433
+Average shortest path length (largest component): 3.26540
